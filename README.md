@@ -1,2 +1,1 @@
-# Linkssmartpesa-
-Siiitaiji usumbufu ndani ya app 
+# Linkssmartpesa- re bonjour cher utilisateur pas de problème 
